@@ -26,17 +26,15 @@ public class H2_main {
 		}
 		
 		if(x==true &  y==true) {
-		a=true;	
+		   a=true;	
 		}else {
-		a=false;	
+		   a=false;	
 		}
 		if(x==true| x!=y) {
-		b=true;
+		   b=true;
 		}else {
-		b=false;	
+		   b=false;	
 		}
-		
-		System.out.println(a+" "+b+" "+c+" "+x+" "+y );
 		
 	}
 
